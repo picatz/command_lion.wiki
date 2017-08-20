@@ -10,7 +10,7 @@ Now, we just want our application to run when the file is run, so we'll wrap eve
 ```ruby
 # required gems
 
-CommandLion::Application.run do
+CommandLion::App.run do
   # the following code
 end
 ```
