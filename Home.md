@@ -1,8 +1,3 @@
-Welcome to the `command_lion` wiki!
-
-# What is Command Lion?
-Command Lion is a command-line application framework. Built ontop of the Ruby programming language, Command Lion provides a simple DSL ( domain specific language ) for building your application.
-
 ## Installation
 Command Lion is distributed as a Ruby gem. So, if you have Ruby installed, you should be able to install it with the following command:
 
