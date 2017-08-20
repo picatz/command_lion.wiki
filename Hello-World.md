@@ -1,5 +1,4 @@
-## Hello World
-To show how to build an application with Command Lion, let's build a "Hello World" CLI app.
+To show how to build an application with Command Lion, let's build a contrived "Hello World" CLI app.
 
 ##### Requiring the Gem
 To get started, we will need to require the `command_lion` gem:
