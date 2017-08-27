@@ -72,7 +72,7 @@ CommandLion::App.run do
     end
 
     option :example do
-      flag 
+      flag "--count"
       type :integer
       default 1
       description "How many times to print to the screen."
