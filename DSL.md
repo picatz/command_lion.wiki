@@ -39,6 +39,7 @@ CommandLion::App.run do
   # previous code...
 
   command :example do
+    flag "-e"
     type :string
     default "something"
     description "An example command."
