@@ -1,1 +1,1 @@
-Welcome to the command_lion wiki!
+Documentation is currently a work in progress!
